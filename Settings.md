@@ -23,7 +23,6 @@ $ chsh -s /usr/local/bin/zsh
 ```
 
 ### preztoの導入
-preztoが初期設定で持っているzshの設定ファイルを設定するため、現存するファイルは退避しておく。
 ```
 $ git clone --recursive https://github.com/sorin-ionescu/prezto.git "${ZDOTDIR:-$HOME}/.zprezto"
 ```

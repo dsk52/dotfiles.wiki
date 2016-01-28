@@ -33,7 +33,7 @@ $ git clone --recursive https://github.com/sorin-ionescu/prezto.git "${ZDOTDIR:-
 ```
 $ ln -s ~/.dotfiles/zsh/.zshrc ~/.zshrc
 $ ln -s ~/.dotfiles/zsh/.zshenv ~/.zshenv
-$ ln -s ~/.dotfiles/zsh/.zshrc ~/.zshrc
+$ ln -s ~/.dotfiles/zsh/.zsh_profile ~/.zsh_profile
 
 $ ln -s ~/.dotfiles/zprezto/.zprezto ~/.zprezto
 ```
